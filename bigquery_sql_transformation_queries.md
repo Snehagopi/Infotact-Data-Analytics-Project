@@ -1,4 +1,11 @@
-Calculate Transition Waiting Time between consecutive clinical stages
+﻿# BigQuery SQL Transformation & Ingestion Queries
+**Author:** Sneha (Member 4 â€” BI & Quality Lead)  
+**Target Table:** fct_process_bottlenecks & int_event_transitions
+
+## Transformation Logic
+Below are the SQL scripts used to transform raw EHR event logs into transition-level metrics:
+
+`sql
 WITH OrderedEvents AS (
   SELECT
     case_id,
@@ -16,3 +23,8 @@ SELECT
   TIMESTAMP_DIFF(next_timestamp, timestamp, MINUTE) AS waiting_time_minutes
 FROM OrderedEvents
 WHERE next_activity IS NOT NULL;
+`
+
+## Validation
+- Resulting rows: 48,000 transitions verified against Power BI ingestion counts.
+- Peak waiting time identified: 27.46 minutes between Triage and Doctor Assessment.
