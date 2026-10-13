@@ -38,3 +38,12 @@ print("Activity transitions:", len(dfg))
 
 # Display the discovered process map
 pm4py.view_dfg(dfg, start_activities, end_activities)
+
+
+pm4py.save_vis_dfg(
+    dfg,
+    start_activities,
+    end_activities,
+    "process_map.png"
+)
+print("Process map saved as process_map.png")
