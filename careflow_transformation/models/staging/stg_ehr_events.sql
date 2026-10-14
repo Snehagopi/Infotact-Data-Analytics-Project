@@ -1,0 +1,16 @@
+with source as (
+    select * from {{ source('raw_data', 'raw_ehr_events') }}
+),
+
+renamed as (
+    select
+        cast(event_id as varchar) as event_id,
+        cast(patient_id as varchar) as patient_id,
+        cast(timestamp as timestamp) as event_timestamp,
+        lower(event_type) as event_type,
+        cast(department as varchar) as department_name,
+        cast(details as varchar) as event_details
+    from source
+)
+
+select * from renamed
