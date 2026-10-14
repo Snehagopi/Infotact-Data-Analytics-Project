@@ -1,0 +1,93 @@
+[0m19:02:15.405783 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x789b771ed2b0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x789b79417750>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x789b75b87c50>]}
+
+
+============================== 19:02:15.409460 | 145b344a-b640-4b76-a517-8548f400913a ==============================
+[0m19:02:15.409460 [info ] [MainThread]: Running with dbt=1.12.6
+[0m19:02:15.410342 [debug] [MainThread]: running dbt with arguments {'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'invocation_command': 'dbt init analytics_project', 'maximum_seed_size_mib': '1', 'log_format': 'default', 'no_print': 'None', 'write_json': 'True', 'fail_fast': 'False', 'partial_parse': 'True', 'debug': 'False', 'warn_error': 'None', 'log_path': 'logs', 'indirect_selection': 'eager', 'cache_selected_only': 'False', 'hints_enabled': 'True', 'version_check': 'True', 'log_cache_events': 'False', 'quiet': 'False', 'send_anonymous_usage_stats': 'True', 'printer_width': '80', 'introspect': 'True', 'profiles_dir': '/home/codespace/.dbt', 'empty': 'None', 'use_colors': 'True', 'use_experimental_parser': 'False'}
+[0m19:02:15.449071 [debug] [MainThread]: Starter project path: /usr/local/python/3.14.2/lib/python3.14/site-packages/dbt/include/starter_project
+[0m19:02:15.458038 [info ] [MainThread]: Setting up your profile.
+[0m19:09:57.143115 [info ] [MainThread]: Profile analytics_project written to /home/codespace/.dbt/profiles.yml using target's profile_template.yml and your supplied values.
+[0m19:09:57.145581 [info ] [MainThread]: Running dbt debug to validate the project...
+[0m19:09:57.146463 [info ] [MainThread]: dbt version: 1.12.6
+[0m19:09:57.147065 [info ] [MainThread]: python version: 3.14.2
+[0m19:09:57.147759 [info ] [MainThread]: python path: /usr/local/python/3.14.2/bin/python3
+[0m19:09:57.148497 [info ] [MainThread]: os info: Linux-6.8.0-1064-azure-x86_64-with-glibc2.39
+[0m19:09:57.224710 [info ] [MainThread]: Using profiles dir at /home/codespace/.dbt
+[0m19:09:57.225696 [info ] [MainThread]: Using profiles.yml file at /home/codespace/.dbt/profiles.yml
+[0m19:09:57.226550 [info ] [MainThread]: Using dbt_project.yml file at /workspaces/Infotact-Data-Analytics-Project/analytics_project/dbt_project.yml
+[0m19:09:57.229237 [info ] [MainThread]: adapter type: bigquery
+[0m19:09:57.229999 [info ] [MainThread]: adapter version: 1.12.1
+[0m19:09:57.375635 [info ] [MainThread]: Configuration:
+[0m19:09:57.376310 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m19:09:57.376822 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m19:09:57.377352 [info ] [MainThread]: Required dependencies:
+[0m19:09:57.377913 [debug] [MainThread]: Executing "git --help"
+[0m19:09:57.382649 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m19:09:57.383298 [debug] [MainThread]: STDERR: "b''"
+[0m19:09:57.384127 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m19:09:57.384819 [info ] [MainThread]: Connection:
+[0m19:09:57.385554 [info ] [MainThread]:   method: service-account
+[0m19:09:57.386157 [info ] [MainThread]:   database: 114630814655639619044
+[0m19:09:57.386641 [info ] [MainThread]:   execution_project: 114630814655639619044
+[0m19:09:57.387138 [info ] [MainThread]:   schema: raw_ehr_events.csv
+[0m19:09:57.387602 [info ] [MainThread]:   location: US
+[0m19:09:57.388096 [info ] [MainThread]:   priority: interactive
+[0m19:09:57.388561 [info ] [MainThread]:   maximum_bytes_billed: None
+[0m19:09:57.389053 [info ] [MainThread]:   reservation: None
+[0m19:09:57.389564 [info ] [MainThread]:   impersonate_service_account: None
+[0m19:09:57.390116 [info ] [MainThread]:   job_retry_deadline_seconds: None
+[0m19:09:57.390582 [info ] [MainThread]:   job_retries: 1
+[0m19:09:57.391260 [info ] [MainThread]:   job_creation_timeout_seconds: None
+[0m19:09:57.391912 [info ] [MainThread]:   job_execution_timeout_seconds: 300
+[0m19:09:57.392539 [info ] [MainThread]:   job_link_info_level_log: False
+[0m19:09:57.393160 [info ] [MainThread]:   timeout_seconds: 300
+[0m19:09:57.393642 [info ] [MainThread]:   client_id: None
+[0m19:09:57.394200 [info ] [MainThread]:   token_uri: None
+[0m19:09:57.394681 [info ] [MainThread]:   compute_region: None
+[0m19:09:57.395234 [info ] [MainThread]:   dataproc_cluster_name: None
+[0m19:09:57.395898 [info ] [MainThread]:   gcs_bucket: None
+[0m19:09:57.396532 [info ] [MainThread]:   dataproc_batch: None
+[0m19:09:57.397507 [info ] [MainThread]: Registered adapter: bigquery=1.12.1
+[0m19:09:57.599105 [debug] [MainThread]: Acquiring new bigquery connection 'debug'
+[0m19:09:57.599675 [debug] [MainThread]: On debug: select 1 as id
+[0m19:09:57.600271 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m19:09:57.600885 [debug] [MainThread]: BigQuery adapter: Got an error when attempting to create a bigquery " "client: '[Errno 2] No such file or directory: 'keys/service-account.json''
+[0m19:09:57.601460 [debug] [MainThread]: BigQuery adapter: Unhandled error while running:
+select 1 as id
+[0m19:09:57.601927 [debug] [MainThread]: BigQuery adapter: Database Error
+  [Errno 2] No such file or directory: 'keys/service-account.json'
+[0m19:09:57.602366 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m19:09:57.603106 [info ] [MainThread]: [31m1 check failed:[0m
+[0m19:09:57.603630 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >'NoneType' object has no attribute 'close'
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m19:09:57.604201 [info ] [MainThread]: Your new dbt project "analytics_project" was created!
+Initialized new project in /workspaces/Infotact-Data-Analytics-Project/analytics_project/analytics_project
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m19:09:57.604712 [info ] [MainThread]: [31mYour profile may need adjustments. You can find the logs of `dbt debug` above[0m
+[0m19:09:57.605490 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 462.32053, "process_in_blocks": "1208", "process_kernel_time": 0.530709, "process_mem_max_rss": "258736", "process_out_blocks": "96", "process_user_time": 4.062157}
+[0m19:09:57.606466 [debug] [MainThread]: Command `dbt init` succeeded at 19:09:57.606335 after 462.32 seconds
+[0m19:09:57.606966 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x789b5f2c8640>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x789b5f3572f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x789b5f3358c0>]}
+[0m19:09:57.607597 [debug] [MainThread]: Flushing usage events
+[0m19:09:58.470462 [debug] [MainThread]: An error was encountered while trying to flush usage events
