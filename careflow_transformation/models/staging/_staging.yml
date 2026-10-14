@@ -1,0 +1,25 @@
+version: 2
+
+models:
+  - name: stg_ehr_events
+    description: "Cleaned and standardized raw electronic health record (EHR) event logs."
+    columns:
+      - name: event_id
+        description: "Primary key for each EHR event."
+        tests:
+          - unique
+          - not_null
+      - name: patient_id
+        description: "Identifier for the patient associated with the event."
+        tests:
+          - not_null
+      - name: event_timestamp
+        description: "Standardized timestamp of when the event occurred."
+        tests:
+          - not_null
+      - name: event_type
+        description: "Lowercased type/category of the event."
+      - name: department_name
+        description: "Department where the event took place."
+      - name: event_details
+        description: "Additional details recorded for the event."
