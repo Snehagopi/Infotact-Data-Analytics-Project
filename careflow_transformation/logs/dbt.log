@@ -1,0 +1,28 @@
+[0m18:42:38.741664 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ad1931592b0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ad195303750>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ad191aebc50>]}
+
+
+============================== 18:42:38.745216 | 60e0c166-e651-47d2-912b-1124aa4bddaf ==============================
+[0m18:42:38.745216 [info ] [MainThread]: Running with dbt=1.12.6
+[0m18:42:38.746125 [debug] [MainThread]: running dbt with arguments {'log_cache_events': 'False', 'static_parser': 'True', 'printer_width': '80', 'maximum_seed_size_mib': '1', 'invocation_command': 'dbt run --select int_ehr_events_processed', 'debug': 'False', 'no_print': 'None', 'warn_error': 'None', 'fail_fast': 'False', 'empty': 'False', 'use_experimental_parser': 'False', 'write_json': 'True', 'cache_selected_only': 'False', 'log_path': '/workspaces/Infotact-Data-Analytics-Project/careflow_transformation/logs', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True', 'introspect': 'True', 'use_colors': 'True', 'indirect_selection': 'eager', 'partial_parse': 'True', 'target_path': 'None', 'quiet': 'False', 'profiles_dir': '/home/codespace/.dbt', 'log_format': 'default', 'hints_enabled': 'True'}
+[0m18:42:38.748999 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Runtime Error
+  Could not find profile named 'careflow_transformation'
+[0m18:42:38.750102 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 0.1439157, "process_in_blocks": "8", "process_kernel_time": 0.267563, "process_mem_max_rss": "135928", "process_out_blocks": "8", "process_user_time": 2.973918}
+[0m18:42:38.750717 [debug] [MainThread]: Command `dbt run` failed at 18:42:38.750603 after 0.14 seconds
+[0m18:42:38.751156 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ad191a61cd0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ad191b055b0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ad191b0a360>]}
+[0m18:42:38.751701 [debug] [MainThread]: Flushing usage events
+[0m18:42:39.621154 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m18:43:25.780009 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7cdadce5d2b0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7cdadf00f750>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7cdadb7e3c50>]}
+
+
+============================== 18:43:25.784571 | fde4086c-12bd-4f3f-bf8b-212fbeff61c3 ==============================
+[0m18:43:25.784571 [info ] [MainThread]: Running with dbt=1.12.6
+[0m18:43:25.785308 [debug] [MainThread]: running dbt with arguments {'log_cache_events': 'False', 'use_experimental_parser': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'maximum_seed_size_mib': '1', 'debug': 'False', 'log_format': 'default', 'profiles_dir': '/home/codespace/.dbt', 'partial_parse': 'True', 'introspect': 'True', 'version_check': 'True', 'write_json': 'True', 'log_path': '/workspaces/Infotact-Data-Analytics-Project/careflow_transformation/logs', 'no_print': 'None', 'invocation_command': 'dbt run --select int_ehr_events_processed', 'printer_width': '80', 'target_path': 'None', 'warn_error': 'None', 'send_anonymous_usage_stats': 'True', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'empty': 'False', 'quiet': 'False', 'use_colors': 'True', 'fail_fast': 'False', 'cache_selected_only': 'False'}
+[0m18:43:25.788236 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Runtime Error
+  Could not find profile named 'careflow_transformation'
+[0m18:43:25.789567 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 0.13196817, "process_in_blocks": "0", "process_kernel_time": 0.252171, "process_mem_max_rss": "135984", "process_out_blocks": "16", "process_user_time": 3.026059}
+[0m18:43:25.790375 [debug] [MainThread]: Command `dbt run` failed at 18:43:25.790243 after 0.13 seconds
+[0m18:43:25.790893 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7cdadb769cd0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7cdadb80d5b0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7cdadb812360>]}
+[0m18:43:25.791759 [debug] [MainThread]: Flushing usage events
+[0m18:43:26.563347 [debug] [MainThread]: An error was encountered while trying to flush usage events
