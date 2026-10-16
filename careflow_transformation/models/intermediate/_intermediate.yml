@@ -1,0 +1,23 @@
+version: 2
+
+models:
+  - name: int_ehr_events_processed
+    description: "Processed and categorized intermediate EHR event logs with business logic applied."
+    columns:
+      - name: event_id
+        description: "Primary key for each event."
+        tests:
+          - unique
+          - not_null
+      - name: patient_id
+        description: "Identifier for the patient."
+        tests:
+          - not_null
+      - name: event_date
+        description: "Truncated date when the event occurred."
+        tests:
+          - not_null
+      - name: event_category
+        description: "Categorized business grouping for the event type."
+        tests:
+          - not_null
