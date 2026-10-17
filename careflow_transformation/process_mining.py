@@ -84,3 +84,17 @@ pm4py.save_vis_petri_net(
 )
 
 print("Inductive Miner model saved to:", inductive_path)
+
+# Heuristics Miner: Discover frequent activity relationships
+print("\nHeuristics Miner Analysis")
+
+heuristics_net = pm4py.discover_heuristics_net(event_log)
+
+heuristics_path = BASE_DIR / "heuristics_process_model.png"
+
+pm4py.save_vis_heuristics_net(
+    heuristics_net,
+    str(heuristics_path)
+)
+
+print("Heuristics Miner model saved to:", heuristics_path)
