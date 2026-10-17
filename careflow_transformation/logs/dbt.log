@@ -1,0 +1,36 @@
+[0m20:28:13.432222 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fe79a0da270>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fe79c03ce10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fe798a3b9d0>]}
+
+
+============================== 20:28:13.436201 | 3a4b8562-00ed-4844-a7ec-7ffefee6659d ==============================
+[0m20:28:13.436201 [info ] [MainThread]: Running with dbt=1.12.6
+[0m20:28:13.436999 [debug] [MainThread]: running dbt with arguments {'send_anonymous_usage_stats': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'quiet': 'False', 'profiles_dir': '/home/codespace/.dbt', 'warn_error': 'None', 'write_json': 'True', 'introspect': 'True', 'version_check': 'True', 'static_parser': 'True', 'printer_width': '80', 'cache_selected_only': 'False', 'hints_enabled': 'True', 'use_colors': 'True', 'partial_parse': 'True', 'target_path': 'None', 'maximum_seed_size_mib': '1', 'log_cache_events': 'False', 'invocation_command': 'dbt debug', 'debug': 'False', 'log_path': '/workspaces/Infotact-Data-Analytics-Project/careflow_transformation/logs', 'no_print': 'None', 'empty': 'None', 'log_format': 'default', 'fail_fast': 'False'}
+[0m20:28:13.452305 [info ] [MainThread]: dbt version: 1.12.6
+[0m20:28:13.452942 [info ] [MainThread]: python version: 3.14.2
+[0m20:28:13.453480 [info ] [MainThread]: python path: /workspaces/Infotact-Data-Analytics-Project/careflow_transformation/venv/bin/python3
+[0m20:28:13.453946 [info ] [MainThread]: os info: Linux-6.8.0-1064-azure-x86_64-with-glibc2.39
+[0m20:28:13.454490 [info ] [MainThread]: Using profiles dir at /home/codespace/.dbt
+[0m20:28:13.454965 [info ] [MainThread]: Using profiles.yml file at /home/codespace/.dbt/profiles.yml
+[0m20:28:13.455487 [info ] [MainThread]: Using dbt_project.yml file at /workspaces/Infotact-Data-Analytics-Project/careflow_transformation/dbt_project.yml
+[0m20:28:13.617799 [info ] [MainThread]: Configuration:
+[0m20:28:13.618509 [info ] [MainThread]:   profiles.yml file [[31mERROR not found[0m]
+[0m20:28:13.619240 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m20:28:13.619784 [info ] [MainThread]: Required dependencies:
+[0m20:28:13.620381 [debug] [MainThread]: Executing "git --help"
+[0m20:28:13.624447 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m20:28:13.625365 [debug] [MainThread]: STDERR: "b''"
+[0m20:28:13.625980 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m20:28:13.626608 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m20:28:13.627290 [info ] [MainThread]: [31m1 check failed:[0m
+[0m20:28:13.627970 [info ] [MainThread]: dbt looked for a profiles.yml file in /home/codespace/.dbt/profiles.yml, but did
+not find one. For more information on configuring your profile, consult the
+documentation:
+
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m20:28:13.629527 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.31803644, "process_in_blocks": "11024", "process_kernel_time": 0.268103, "process_mem_max_rss": "120952", "process_out_blocks": "16", "process_user_time": 2.026112}
+[0m20:28:13.630202 [debug] [MainThread]: Command `dbt debug` failed at 20:28:13.630033 after 0.32 seconds
+[0m20:28:13.630706 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fe798a81cd0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fe7987d6d50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fe798767790>]}
+[0m20:28:13.631323 [debug] [MainThread]: Flushing usage events
+[0m20:28:14.635933 [debug] [MainThread]: An error was encountered while trying to flush usage events
