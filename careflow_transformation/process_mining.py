@@ -67,42 +67,20 @@ for i, (variant, count) in enumerate(variant_counts[:10], start=1):
     print("Number of cases:", count)
 
 
-# Activity Transition Waiting-Time Analysis
-print("\nActivity Transition Waiting-Time Analysis")
+# Inductive Miner: Discover a structured process model
+print("\nInductive Miner Analysis")
 
-df_analysis = df.sort_values(["Case_ID", "Timestamp"]).copy()
-
-df_analysis["Next_Activity"] = (
-    df_analysis.groupby("Case_ID")["Activity_Name"].shift(-1)
-)
-df_analysis["Next_Timestamp"] = (
-    df_analysis.groupby("Case_ID")["Timestamp"].shift(-1)
+inductive_net, initial_marking, final_marking = (
+    pm4py.discover_petri_net_inductive(event_log)
 )
 
-df_analysis["Wait_Minutes"] = (
-    df_analysis["Next_Timestamp"] - df_analysis["Timestamp"]
-).dt.total_seconds() / 60
+inductive_path = BASE_DIR / "inductive_process_model.png"
 
-transitions = df_analysis.dropna(
-    subset=["Next_Activity", "Wait_Minutes"]
-).copy()
-
-transition_summary = (
-    transitions.groupby(["Activity_Name", "Next_Activity"])
-    .agg(
-        transition_count=("Wait_Minutes", "size"),
-        average_wait_minutes=("Wait_Minutes", "mean"),
-        median_wait_minutes=("Wait_Minutes", "median")
-    )
-    .reset_index()
-    .sort_values("average_wait_minutes", ascending=False)
+pm4py.save_vis_petri_net(
+    inductive_net,
+    initial_marking,
+    final_marking,
+    str(inductive_path)
 )
 
-print(transition_summary.to_string(index=False))
-
-transition_summary.to_csv(
-    BASE_DIR / "transition_waiting_times.csv",
-    index=False
-)
-
-print("\nWaiting-time report saved as transition_waiting_times.csv")
+print("Inductive Miner model saved to:", inductive_path)
