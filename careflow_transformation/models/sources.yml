@@ -1,9 +1,8 @@
 version: 2
 
 sources:
-  - name: raw_data
-    database: your_database_or_project_id
-    schema: public
+  - name: careflow
+    database: careflow-project-511015
+    schema: careflow_dataset
     tables:
       - name: raw_ehr_events
-        description: "Raw electronic health record event logs."
