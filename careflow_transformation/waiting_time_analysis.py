@@ -2,9 +2,10 @@ from pathlib import Path
 import pandas as pd
 
 BASE_DIR = Path(__file__).resolve().parent
-csv_path = BASE_DIR / "data" / "clean_ehr_logs.csv"
+from bigquery_loader import load_ehr_logs
 
-df = pd.read_csv(csv_path)
+df = load_ehr_logs()
+
 df["Timestamp"] = pd.to_datetime(df["Timestamp"], errors="coerce")
 
 # Activity Transition Waiting-Time Analysis
