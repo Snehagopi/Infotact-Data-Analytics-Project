@@ -5,9 +5,9 @@ import pm4py
 
 # Load the cleaned EHR event log
 BASE_DIR = Path(__file__).resolve().parent
-csv_path = BASE_DIR / "data" / "clean_ehr_logs.csv"
+from bigquery_loader import load_ehr_logs
 
-df = pd.read_csv(csv_path)
+df = load_ehr_logs()
 
 # Prepare data for PM4Py
 df["Case_ID"] = df["Case_ID"].astype(str).str.strip()
