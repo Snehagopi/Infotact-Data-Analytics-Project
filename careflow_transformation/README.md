@@ -1,15 +1,59 @@
-Welcome to your new dbt project!
+# CareFlow Process Mining
 
-### Using the starter project
+This is my process mining project on hospital EHR data. The goal was to see how
+patients actually move through the hospital (Registration, Triage, Doctor, X-Ray,
+Discharge), where they wait the most, and why some patients take longer.
 
-Try running the following commands:
-- dbt run
-- dbt test
+## How it works
 
+1. The raw EHR events are stored in BigQuery (`raw_ehr_events`).
+2. I used dbt to clean this data. The model `stg_ehr_logs` splits the raw rows
+   into Case_ID, Activity_Name and Timestamp.
+3. `bigquery_loader.py` reads the `stg_ehr_logs` table into a pandas dataframe.
+4. Then I used PM4Py for the process mining part.
 
-### Resources:
-- Learn more about dbt [in the docs](https://docs.getdbt.com/docs/introduction)
-- Check out [Discourse](https://discourse.getdbt.com/) for commonly asked questions and answers
-- Join the [chat](https://community.getdbt.com/) on Slack for live discussions and support
-- Find [dbt events](https://events.getdbt.com) near you
-- Check out [the blog](https://blog.getdbt.com/) for the latest news on dbt's development and best practices
+## Files
+
+- `models/staging/stg_ehr_logs.sql` - dbt staging model
+- `analyses/` - SQL queries I used to check missing values and sort the events
+- `bigquery_loader.py` - loads the cleaned data from BigQuery
+- `process_mining.py` - process map, variants, inductive miner and heuristics miner
+- `waiting_time_analysis.py` - waiting time between each pair of activities
+- `careflow_process_mining.ipynb` - Colab notebook with the whole analysis and findings
+
+Output files:
+- `process_map.png`, `inductive_process_model.png`, `heuristics_process_model.png`, `performance_dfg.png`
+- `transition_waiting_times.csv`, `variant_case_durations.csv`
+
+## How to run
+
+Install the packages:
+```
+pip install dbt-bigquery pm4py pandas google-cloud-bigquery db-dtypes
+```
+
+You need the BigQuery service account key at `~/.dbt/careflow-key.json`.
+Then:
+```
+dbt run --select stg_ehr_logs
+python process_mining.py
+python waiting_time_analysis.py
+```
+
+## What I found
+
+- The data has 10,000 cases and 58,102 events.
+- There are only 2 paths in the process:
+  - Normal: Registration -> Triage -> Doctor -> X-Ray -> Discharge (5,949 cases)
+  - With rework: Registration -> Triage -> Doctor -> X-Ray -> Triage -> Doctor -> Discharge (4,051 cases)
+- The biggest wait is between Doctor and X-Ray, around 27-28 minutes on average.
+  Every patient goes through this step.
+- Around 40% of patients go back to Triage after the X-Ray. These patients stay about
+  115 minutes in total compared to 77 minutes for the normal path, so almost 38 minutes extra.
+
+## Suggestions
+
+- Reduce the wait for X-Ray after the doctor visit, for example by booking the X-Ray
+  as soon as the doctor asks for it.
+- Check why so many patients go back to Triage after X-Ray. If the X-Ray report went
+  straight to the doctor, the extra Triage visit could be avoided.
