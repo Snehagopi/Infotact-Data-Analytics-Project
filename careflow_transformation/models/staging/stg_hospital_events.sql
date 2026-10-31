@@ -4,4 +4,4 @@ SELECT
     CAST(timestamp AS TIMESTAMP) AS event_timestamp,
     CAST(resource AS STRING) AS assigned_resource,
     CAST(department AS STRING) AS department_name
-FROM {{ source('hospital_raw', 'raw_ehr_events') }}
+FROM {{ source('careflow', 'raw_ehr_events') }}
