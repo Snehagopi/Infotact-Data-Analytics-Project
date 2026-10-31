@@ -1,11 +1,19 @@
-WITH case_paths AS (
+WITH ordered_path AS (
+    SELECT
+        case_id,
+        activity_name,
+        event_timestamp,
+        LAG(activity_name) OVER (PARTITION BY case_id ORDER BY event_timestamp) AS prev_activity
+    FROM `careflow-project-511015`.`careflow_dataset_staging`.`stg_hospital_events`
+),
+case_paths AS (
     SELECT
         case_id,
         STRING_AGG(activity_name, ' -> ' ORDER BY event_timestamp) AS actual_path,
         COUNT(*) AS total_events,
         MIN(event_timestamp) AS case_start_time,
-        LOGICAL_OR(activity_name = 'Pharmacy' AND LAG(activity_name) OVER (PARTITION BY case_id ORDER BY event_timestamp) = 'Registration') AS skipped_triage_or_doctor
-    FROM `careflow-project-511015`.`careflow_dataset_staging`.`stg_hospital_events`
+        LOGICAL_OR(activity_name = 'Pharmacy' AND prev_activity = 'Registration') AS skipped_triage_or_doctor
+    FROM ordered_path
     GROUP BY case_id
 )
 SELECT

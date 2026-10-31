@@ -977,3 +977,395 @@ FROM case_paths
 [0m20:40:54.075360 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7be9201226f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7be9394b56d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7be9200ffd70>]}
 [0m20:40:54.076114 [debug] [MainThread]: Flushing usage events
 [0m20:40:55.063928 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m20:46:02.503949 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7400e08be120>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7400e279ccd0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7400df117890>]}
+
+
+============================== 20:46:02.507676 | c5a06745-1136-4978-95dd-1fbf2a268000 ==============================
+[0m20:46:02.507676 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m20:46:02.508522 [debug] [MainThread]: running dbt with arguments {'log_cache_events': 'False', 'use_experimental_parser': 'False', 'debug': 'False', 'version_check': 'True', 'printer_width': '80', 'profiles_dir': '.', 'write_json': 'True', 'cache_selected_only': 'False', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'quiet': 'False', 'maximum_seed_size_mib': '1', 'no_print': 'None', 'empty': 'False', 'introspect': 'True', 'use_colors': 'True', 'log_format': 'default', 'partial_parse': 'True', 'invocation_command': 'dbt run --profiles-dir . --full-refresh', 'log_path': '/workspaces/Infotact-Data-Analytics-Project/careflow_transformation/logs', 'warn_error': 'None', 'indirect_selection': 'eager', 'fail_fast': 'False', 'hints_enabled': 'True', 'target_path': 'None'}
+[0m20:46:02.509075 [debug] [MainThread]: Tracking: tracking
+[0m20:46:03.448991 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'c5a06745-1136-4978-95dd-1fbf2a268000', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7400cc7aa060>]}
+[0m20:46:03.570249 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'c5a06745-1136-4978-95dd-1fbf2a268000', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7400dfeab240>]}
+[0m20:46:03.571730 [info ] [MainThread]: Registered adapter: bigquery=1.12.1
+[0m20:46:03.866673 [debug] [MainThread]: checksum: 2326cbd69d492369623de14dc3c4eb7e55972d9ff8b14f342ac2bb180c17fb78, vars: {}, profile: careflow_transformation, target: dev, version: 1.13.0b1
+[0m20:46:04.044064 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 3 files changed.
+[0m20:46:04.045106 [debug] [MainThread]: Partial parsing: updated file: careflow_transformation://models/intermediate/int_ehr_events_processed.sql
+[0m20:46:04.045645 [debug] [MainThread]: Partial parsing: updated file: careflow_transformation://models/marts/fct_conformance_cases.sql
+[0m20:46:04.046243 [debug] [MainThread]: Partial parsing: updated file: careflow_transformation://models/intermediate/int_event_transitions.sql
+[0m20:46:04.887468 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'c5a06745-1136-4978-95dd-1fbf2a268000', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7400cc343c50>]}
+[0m20:46:05.034703 [debug] [MainThread]: Wrote artifact WritableManifest to /workspaces/Infotact-Data-Analytics-Project/careflow_transformation/target/manifest.json
+[0m20:46:05.037166 [debug] [MainThread]: Wrote artifact SemanticManifest to /workspaces/Infotact-Data-Analytics-Project/careflow_transformation/target/semantic_manifest.json
+[0m20:46:05.053197 [debug] [MainThread]: Wrote artifact OsiDocument to /workspaces/Infotact-Data-Analytics-Project/careflow_transformation/target/osi_document.json
+[0m20:46:05.062634 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'c5a06745-1136-4978-95dd-1fbf2a268000', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7400c77558b0>]}
+[0m20:46:05.063263 [info ] [MainThread]: Found 8 models, 12 data tests, 1 source, 561 macros
+[0m20:46:05.063846 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'c5a06745-1136-4978-95dd-1fbf2a268000', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7400c7766270>]}
+[0m20:46:05.066547 [info ] [MainThread]: 
+[0m20:46:05.067129 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m20:46:05.067619 [info ] [MainThread]: 
+[0m20:46:05.068368 [debug] [MainThread]: Acquiring new bigquery connection 'master'
+[0m20:46:05.074684 [debug] [ThreadPool]: Acquiring new bigquery connection 'list_careflow-project-511015'
+[0m20:46:05.075355 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m20:46:05.076073 [debug] [ThreadPool]: Acquiring new bigquery connection 'list_careflow-project-511015'
+[0m20:46:05.119364 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m20:46:05.120953 [debug] [ThreadPool]: Acquiring new bigquery connection 'list_careflow-project-511015'
+[0m20:46:05.121692 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m20:46:05.966240 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_careflow-project-511015, now list_careflow-project-511015_careflow_dataset_staging)
+[0m20:46:05.968321 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m20:46:05.967759 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_careflow-project-511015, now list_careflow-project-511015_careflow_dataset_intermediate)
+[0m20:46:05.967129 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_careflow-project-511015, now list_careflow-project-511015_careflow_dataset_marts)
+[0m20:46:06.011323 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m20:46:06.010542 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m20:46:07.099240 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'c5a06745-1136-4978-95dd-1fbf2a268000', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7400c78d7e10>]}
+[0m20:46:07.099878 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m20:46:07.146065 [debug] [Thread-8 (]: Began running node model.careflow_transformation.stg_ehr_logs
+[0m20:46:07.147418 [debug] [Thread-9 (]: Began running node model.careflow_transformation.stg_hospital_events
+[0m20:46:07.149278 [info ] [Thread-8 (]: 2 of 8 START sql view model careflow_dataset_staging.stg_ehr_logs .............. [RUN]
+[0m20:46:07.150660 [debug] [Thread-8 (]: Re-using an available connection from the pool (formerly list_careflow-project-511015_careflow_dataset_staging, now model.careflow_transformation.stg_ehr_logs)
+[0m20:46:07.151329 [debug] [Thread-8 (]: Began compiling node model.careflow_transformation.stg_ehr_logs
+[0m20:46:07.148605 [debug] [Thread-7 (]: Began running node model.careflow_transformation.stg_ehr_events
+[0m20:46:07.149885 [info ] [Thread-9 (]: 3 of 8 START sql view model careflow_dataset_staging.stg_hospital_events ....... [RUN]
+[0m20:46:07.159304 [debug] [Thread-9 (]: Re-using an available connection from the pool (formerly list_careflow-project-511015_careflow_dataset_marts, now model.careflow_transformation.stg_hospital_events)
+[0m20:46:07.159811 [debug] [Thread-9 (]: Began compiling node model.careflow_transformation.stg_hospital_events
+[0m20:46:07.158006 [info ] [Thread-7 (]: 1 of 8 START sql view model careflow_dataset_staging.stg_ehr_events ............ [RUN]
+[0m20:46:07.158677 [debug] [Thread-8 (]: Writing injected SQL for node "model.careflow_transformation.stg_ehr_logs"
+[0m20:46:07.163771 [debug] [Thread-8 (]: Began executing node model.careflow_transformation.stg_ehr_logs
+[0m20:46:07.162864 [debug] [Thread-7 (]: Re-using an available connection from the pool (formerly list_careflow-project-511015_careflow_dataset_intermediate, now model.careflow_transformation.stg_ehr_events)
+[0m20:46:07.162246 [debug] [Thread-9 (]: Writing injected SQL for node "model.careflow_transformation.stg_hospital_events"
+[0m20:46:07.177284 [debug] [Thread-7 (]: Began compiling node model.careflow_transformation.stg_ehr_events
+[0m20:46:07.205353 [debug] [Thread-7 (]: Writing injected SQL for node "model.careflow_transformation.stg_ehr_events"
+[0m20:46:07.202870 [debug] [Thread-8 (]: Writing runtime sql for node "model.careflow_transformation.stg_ehr_logs"
+[0m20:46:07.205949 [debug] [Thread-9 (]: Began executing node model.careflow_transformation.stg_hospital_events
+[0m20:46:07.209845 [debug] [Thread-9 (]: Writing runtime sql for node "model.careflow_transformation.stg_hospital_events"
+[0m20:46:07.207632 [debug] [Thread-7 (]: Began executing node model.careflow_transformation.stg_ehr_events
+[0m20:46:07.207154 [debug] [Thread-8 (]: On model.careflow_transformation.stg_ehr_logs: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "careflow_transformation", "target_name": "dev", "node_id": "model.careflow_transformation.stg_ehr_logs"} */
+
+
+  create or replace view `careflow-project-511015`.`careflow_dataset_staging`.`stg_ehr_logs`
+  OPTIONS()
+  as WITH raw_data AS (
+
+    SELECT
+        SPLIT(string_field_0, ',') AS fields
+    FROM `careflow-project-511015.careflow_dataset.raw_ehr_events`
+
+),
+
+cleaned AS (
+
+    SELECT
+        TRIM(fields[SAFE_OFFSET(0)]) AS Case_ID,
+        TRIM(fields[SAFE_OFFSET(1)]) AS Activity_Name,
+        SAFE.PARSE_DATETIME(
+            '%Y-%m-%d %H:%M:%S',
+            TRIM(fields[SAFE_OFFSET(2)])
+        ) AS Timestamp
+    FROM raw_data
+
+)
+
+SELECT
+    Case_ID,
+    Activity_Name,
+    Timestamp
+FROM cleaned;
+
+
+[0m20:46:07.213461 [debug] [Thread-8 (]: Opening a new connection, currently in state closed
+[0m20:46:07.212850 [debug] [Thread-9 (]: On model.careflow_transformation.stg_hospital_events: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "careflow_transformation", "target_name": "dev", "node_id": "model.careflow_transformation.stg_hospital_events"} */
+
+
+  create or replace view `careflow-project-511015`.`careflow_dataset_staging`.`stg_hospital_events`
+  OPTIONS()
+  as WITH raw_data AS (
+    SELECT
+        SPLIT(string_field_0, ',') AS fields
+    FROM `careflow-project-511015`.`careflow_dataset`.`raw_ehr_events`
+),
+
+cleaned AS (
+    SELECT
+        TRIM(fields[SAFE_OFFSET(0)]) AS case_id,
+        TRIM(fields[SAFE_OFFSET(1)]) AS activity_name,
+        SAFE.PARSE_DATETIME('%Y-%m-%d %H:%M:%S', TRIM(fields[SAFE_OFFSET(2)])) AS event_timestamp,
+        CAST(NULL AS STRING) AS assigned_resource,
+        CAST(NULL AS STRING) AS department_name
+    FROM raw_data
+    WHERE fields[SAFE_OFFSET(0)] IS NOT NULL AND fields[SAFE_OFFSET(0)] != 'Case_ID'
+)
+
+SELECT * FROM cleaned;
+
+
+[0m20:46:07.212219 [debug] [Thread-7 (]: Writing runtime sql for node "model.careflow_transformation.stg_ehr_events"
+[0m20:46:07.214119 [debug] [Thread-9 (]: Opening a new connection, currently in state closed
+[0m20:46:07.299906 [debug] [Thread-7 (]: On model.careflow_transformation.stg_ehr_events: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "careflow_transformation", "target_name": "dev", "node_id": "model.careflow_transformation.stg_ehr_events"} */
+
+
+  create or replace view `careflow-project-511015`.`careflow_dataset_staging`.`stg_ehr_events`
+  OPTIONS()
+  as WITH raw_data AS (
+    SELECT
+        SPLIT(string_field_0, ',') AS fields
+    FROM `careflow-project-511015`.`careflow_dataset`.`raw_ehr_events`
+),
+
+cleaned AS (
+    SELECT
+        TRIM(fields[SAFE_OFFSET(0)]) AS case_id,
+        TRIM(fields[SAFE_OFFSET(1)]) AS activity_name,
+        SAFE.PARSE_DATETIME('%Y-%m-%d %H:%M:%S', TRIM(fields[SAFE_OFFSET(2)])) AS event_timestamp,
+        'encounter' AS event_type,
+        'General' AS department_name,
+        NULL AS event_details
+    FROM raw_data
+    WHERE fields[SAFE_OFFSET(0)] IS NOT NULL AND fields[SAFE_OFFSET(0)] != 'Case_ID'
+)
+
+SELECT * FROM cleaned;
+
+
+[0m20:46:07.302249 [debug] [Thread-7 (]: Opening a new connection, currently in state closed
+[0m20:46:08.292991 [debug] [Thread-9 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=careflow-project-511015&j=bq:US:1a3b4d87-8f8a-49ed-aeff-302163fd9973&page=queryresults
+[0m20:46:08.295610 [debug] [Thread-7 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=careflow-project-511015&j=bq:US:81443fa6-4812-49e2-9ca2-c9f69c558bb5&page=queryresults
+[0m20:46:08.397018 [debug] [Thread-8 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=careflow-project-511015&j=bq:US:48c0e2a4-7eec-47be-ae82-6f9005a0b811&page=queryresults
+[0m20:46:09.018117 [debug] [Thread-7 (]: SQL status: OK in 0.722 seconds
+[0m20:46:09.071352 [debug] [Thread-9 (]: SQL status: OK in 0.778 seconds
+[0m20:46:09.079512 [debug] [Thread-7 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'c5a06745-1136-4978-95dd-1fbf2a268000', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7400c76659d0>]}
+[0m20:46:09.080568 [debug] [Thread-9 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'c5a06745-1136-4978-95dd-1fbf2a268000', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7400e05d9020>]}
+[0m20:46:09.081399 [info ] [Thread-7 (]: 1 of 8 OK created sql view model careflow_dataset_staging.stg_ehr_events ....... [[32mCREATE VIEW (0 processed)[0m in 1.91s]
+[0m20:46:09.083081 [debug] [Thread-7 (]: Finished running node model.careflow_transformation.stg_ehr_events
+[0m20:46:09.082346 [info ] [Thread-9 (]: 3 of 8 OK created sql view model careflow_dataset_staging.stg_hospital_events .. [[32mCREATE VIEW (0 processed)[0m in 1.92s]
+[0m20:46:09.084339 [debug] [Thread-9 (]: Finished running node model.careflow_transformation.stg_hospital_events
+[0m20:46:09.084875 [debug] [Thread-10 ]: Began running node model.careflow_transformation.int_ehr_events_processed
+[0m20:46:09.086311 [info ] [Thread-10 ]: 4 of 8 START sql view model careflow_dataset_intermediate.int_ehr_events_processed  [RUN]
+[0m20:46:09.087189 [debug] [Thread-10 ]: Acquiring new bigquery connection 'model.careflow_transformation.int_ehr_events_processed'
+[0m20:46:09.087698 [debug] [Thread-9 (]: Began running node model.careflow_transformation.int_event_transitions
+[0m20:46:09.085737 [debug] [Thread-7 (]: Began running node model.careflow_transformation.fct_conformance_cases
+[0m20:46:09.091017 [info ] [Thread-7 (]: 5 of 8 START sql table model careflow_dataset_marts.fct_conformance_cases ...... [RUN]
+[0m20:46:09.091710 [debug] [Thread-7 (]: Re-using an available connection from the pool (formerly model.careflow_transformation.stg_ehr_events, now model.careflow_transformation.fct_conformance_cases)
+[0m20:46:09.089678 [debug] [Thread-10 ]: Began compiling node model.careflow_transformation.int_ehr_events_processed
+[0m20:46:09.094525 [debug] [Thread-10 ]: Writing injected SQL for node "model.careflow_transformation.int_ehr_events_processed"
+[0m20:46:09.090332 [info ] [Thread-9 (]: 6 of 8 START sql view model careflow_dataset_intermediate.int_event_transitions  [RUN]
+[0m20:46:09.092237 [debug] [Thread-7 (]: Began compiling node model.careflow_transformation.fct_conformance_cases
+[0m20:46:09.095360 [debug] [Thread-10 ]: Began executing node model.careflow_transformation.int_ehr_events_processed
+[0m20:46:09.096561 [debug] [Thread-9 (]: Re-using an available connection from the pool (formerly model.careflow_transformation.stg_hospital_events, now model.careflow_transformation.int_event_transitions)
+[0m20:46:09.099909 [debug] [Thread-7 (]: Writing injected SQL for node "model.careflow_transformation.fct_conformance_cases"
+[0m20:46:09.103920 [debug] [Thread-7 (]: Began executing node model.careflow_transformation.fct_conformance_cases
+[0m20:46:09.103165 [debug] [Thread-9 (]: Began compiling node model.careflow_transformation.int_event_transitions
+[0m20:46:09.102573 [debug] [Thread-10 ]: Writing runtime sql for node "model.careflow_transformation.int_ehr_events_processed"
+[0m20:46:09.116272 [debug] [Thread-9 (]: Writing injected SQL for node "model.careflow_transformation.int_event_transitions"
+[0m20:46:09.145147 [debug] [Thread-10 ]: On model.careflow_transformation.int_ehr_events_processed: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "careflow_transformation", "target_name": "dev", "node_id": "model.careflow_transformation.int_ehr_events_processed"} */
+
+
+  create or replace view `careflow-project-511015`.`careflow_dataset_intermediate`.`int_ehr_events_processed`
+  OPTIONS()
+  as with staging as (
+    select * from `careflow-project-511015`.`careflow_dataset_staging`.`stg_ehr_events`
+),
+
+enriched as (
+    select
+        case_id as event_id,
+        case_id as patient_id,
+        event_timestamp,
+        date_trunc(event_timestamp, day) as event_date,
+        event_type,
+        department_name,
+        event_details,
+        'encounter' as event_category
+    from staging
+)
+
+select * from enriched;
+
+
+[0m20:46:09.145865 [debug] [Thread-10 ]: Opening a new connection, currently in state init
+[0m20:46:09.143646 [debug] [Thread-7 (]: Writing runtime sql for node "model.careflow_transformation.fct_conformance_cases"
+[0m20:46:09.144404 [debug] [Thread-8 (]: SQL status: OK in 0.745 seconds
+[0m20:46:09.146594 [debug] [Thread-9 (]: Began executing node model.careflow_transformation.int_event_transitions
+[0m20:46:09.189892 [debug] [Thread-7 (]: On model.careflow_transformation.fct_conformance_cases: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "careflow_transformation", "target_name": "dev", "node_id": "model.careflow_transformation.fct_conformance_cases"} */
+
+  
+    
+
+    create or replace table `careflow-project-511015`.`careflow_dataset_marts`.`fct_conformance_cases`
+      
+    
+    
+
+    
+    OPTIONS()
+    as (
+      WITH ordered_path AS (
+    SELECT
+        case_id,
+        activity_name,
+        event_timestamp,
+        LAG(activity_name) OVER (PARTITION BY case_id ORDER BY event_timestamp) AS prev_activity
+    FROM `careflow-project-511015`.`careflow_dataset_staging`.`stg_hospital_events`
+),
+case_paths AS (
+    SELECT
+        case_id,
+        STRING_AGG(activity_name, ' -> ' ORDER BY event_timestamp) AS actual_path,
+        COUNT(*) AS total_events,
+        MIN(event_timestamp) AS case_start_time,
+        LOGICAL_OR(activity_name = 'Pharmacy' AND prev_activity = 'Registration') AS skipped_triage_or_doctor
+    FROM ordered_path
+    GROUP BY case_id
+)
+SELECT
+    case_id,
+    actual_path,
+    total_events,
+    case_start_time,
+    COALESCE(skipped_triage_or_doctor, FALSE) AS has_skipped_steps
+FROM case_paths
+    );
+  
+[0m20:46:09.195998 [debug] [Thread-8 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'c5a06745-1136-4978-95dd-1fbf2a268000', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7400c7653b10>]}
+[0m20:46:09.198477 [debug] [Thread-9 (]: Writing runtime sql for node "model.careflow_transformation.int_event_transitions"
+[0m20:46:09.199924 [debug] [Thread-7 (]: Opening a new connection, currently in state closed
+[0m20:46:09.202936 [info ] [Thread-8 (]: 2 of 8 OK created sql view model careflow_dataset_staging.stg_ehr_logs ......... [[32mCREATE VIEW (0 processed)[0m in 2.05s]
+[0m20:46:09.204969 [debug] [Thread-9 (]: On model.careflow_transformation.int_event_transitions: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "careflow_transformation", "target_name": "dev", "node_id": "model.careflow_transformation.int_event_transitions"} */
+
+
+  create or replace view `careflow-project-511015`.`careflow_dataset_intermediate`.`int_event_transitions`
+  OPTIONS()
+  as WITH ordered_events AS (
+    SELECT
+        case_id,
+        activity_name AS current_activity,
+        event_timestamp AS current_timestamp,
+        department_name,
+        LAG(activity_name) OVER (PARTITION BY case_id ORDER BY event_timestamp) AS previous_activity,
+        LAG(event_timestamp) OVER (PARTITION BY case_id ORDER BY event_timestamp) AS previous_timestamp
+    FROM `careflow-project-511015`.`careflow_dataset_staging`.`stg_hospital_events`
+)
+
+SELECT
+    case_id,
+    previous_activity,
+    current_activity,
+    CONCAT(COALESCE(previous_activity, 'START'), ' -> ', current_activity) AS transition_path,
+    previous_timestamp,
+    current_timestamp,
+    TIMESTAMP_DIFF(current_timestamp, previous_timestamp, MINUTE) AS transition_duration_minutes
+FROM ordered_events
+WHERE previous_activity IS NOT NULL;
+
+
+[0m20:46:09.252760 [debug] [Thread-9 (]: Opening a new connection, currently in state closed
+[0m20:46:09.251878 [debug] [Thread-8 (]: Finished running node model.careflow_transformation.stg_ehr_logs
+[0m20:46:10.228443 [debug] [Thread-9 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=careflow-project-511015&j=bq:US:29d240d2-fb1f-4544-8dd1-9316e8448c4b&page=queryresults
+[0m20:46:10.428292 [debug] [Thread-7 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=careflow-project-511015&j=bq:US:cd298c7d-ad43-4464-bc17-9e24ca88c751&page=queryresults
+[0m20:46:10.582279 [error] [Thread-9 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=careflow-project-511015&j=bq:US:29d240d2-fb1f-4544-8dd1-9316e8448c4b&page=queryresults
+[0m20:46:10.594548 [debug] [Thread-9 (]: Database Error in model int_event_transitions (models/intermediate/int_event_transitions.sql)
+  No matching signature for function TIMESTAMP_DIFF
+    Argument types: TIMESTAMP, DATETIME, DATE_TIME_PART
+    Signature: TIMESTAMP_DIFF(TIMESTAMP, TIMESTAMP, DATE_TIME_PART)
+      Argument 2: Unable to coerce type DATETIME to expected type TIMESTAMP
+    Signature: TIMESTAMP_DIFF(DATETIME, DATETIME, DATE_TIME_PART)
+      Argument 1: Unable to coerce type TIMESTAMP to expected type DATETIME at [24:5]
+  compiled code at target/run/careflow_transformation/models/intermediate/int_event_transitions.sql
+[0m20:46:10.595306 [debug] [Thread-9 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'c5a06745-1136-4978-95dd-1fbf2a268000', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7400c43c4750>]}
+[0m20:46:10.596122 [error] [Thread-9 (]: 6 of 8 ERROR creating sql view model careflow_dataset_intermediate.int_event_transitions  [[31mERROR[0m in 1.50s]
+[0m20:46:10.596952 [debug] [Thread-9 (]: Finished running node model.careflow_transformation.int_event_transitions
+[0m20:46:10.597676 [debug] [Thread-13 ]: Marking all children of 'model.careflow_transformation.int_event_transitions' to be skipped because of status 'error'.  Reason: Database Error in model int_event_transitions (models/intermediate/int_event_transitions.sql)
+  No matching signature for function TIMESTAMP_DIFF
+    Argument types: TIMESTAMP, DATETIME, DATE_TIME_PART
+    Signature: TIMESTAMP_DIFF(TIMESTAMP, TIMESTAMP, DATE_TIME_PART)
+      Argument 2: Unable to coerce type DATETIME to expected type TIMESTAMP
+    Signature: TIMESTAMP_DIFF(DATETIME, DATETIME, DATE_TIME_PART)
+      Argument 1: Unable to coerce type TIMESTAMP to expected type DATETIME at [24:5]
+  compiled code at target/run/careflow_transformation/models/intermediate/int_event_transitions.sql.
+[0m20:46:10.599134 [debug] [Thread-8 (]: Began running node model.careflow_transformation.fct_process_bottlenecks
+[0m20:46:10.599661 [info ] [Thread-8 (]: 7 of 8 SKIP relation careflow_dataset_marts.fct_process_bottlenecks ............ [[33mSKIP[0m]
+[0m20:46:10.600283 [debug] [Thread-8 (]: Finished running node model.careflow_transformation.fct_process_bottlenecks
+[0m20:46:12.224892 [debug] [Thread-7 (]: SQL status: OK in 1.796 seconds
+[0m20:46:12.626519 [debug] [Thread-7 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'c5a06745-1136-4978-95dd-1fbf2a268000', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7400c76cee40>]}
+[0m20:46:12.627548 [info ] [Thread-7 (]: 5 of 8 OK created sql table model careflow_dataset_marts.fct_conformance_cases . [[32mCREATE TABLE (10.0k rows, 2.0 MiB processed)[0m in 3.53s]
+[0m20:46:12.628534 [debug] [Thread-7 (]: Finished running node model.careflow_transformation.fct_conformance_cases
+[0m20:46:13.075083 [debug] [Thread-10 ]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=careflow-project-511015&j=bq:US:d99e4f43-0ad8-450d-ac9d-c8dc542cbabe&page=queryresults
+[0m20:46:13.769923 [debug] [Thread-10 ]: SQL status: OK in 0.694 seconds
+[0m20:46:13.776928 [debug] [Thread-10 ]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'c5a06745-1136-4978-95dd-1fbf2a268000', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7400c42b5cd0>]}
+[0m20:46:13.778121 [info ] [Thread-10 ]: 4 of 8 OK created sql view model careflow_dataset_intermediate.int_ehr_events_processed  [[32mCREATE VIEW (0 processed)[0m in 4.69s]
+[0m20:46:13.779249 [debug] [Thread-10 ]: Finished running node model.careflow_transformation.int_ehr_events_processed
+[0m20:46:13.780780 [debug] [Thread-9 (]: Began running node model.careflow_transformation.fct_ehr_events
+[0m20:46:13.781729 [info ] [Thread-9 (]: 8 of 8 START sql table model careflow_dataset_marts.fct_ehr_events ............. [RUN]
+[0m20:46:13.782569 [debug] [Thread-9 (]: Re-using an available connection from the pool (formerly model.careflow_transformation.int_event_transitions, now model.careflow_transformation.fct_ehr_events)
+[0m20:46:13.783130 [debug] [Thread-9 (]: Began compiling node model.careflow_transformation.fct_ehr_events
+[0m20:46:13.785707 [debug] [Thread-9 (]: Writing injected SQL for node "model.careflow_transformation.fct_ehr_events"
+[0m20:46:13.786584 [debug] [Thread-9 (]: Began executing node model.careflow_transformation.fct_ehr_events
+[0m20:46:13.789977 [debug] [Thread-9 (]: Writing runtime sql for node "model.careflow_transformation.fct_ehr_events"
+[0m20:46:13.790779 [debug] [Thread-9 (]: On model.careflow_transformation.fct_ehr_events: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "careflow_transformation", "target_name": "dev", "node_id": "model.careflow_transformation.fct_ehr_events"} */
+
+  
+    
+
+    create or replace table `careflow-project-511015`.`careflow_dataset_marts`.`fct_ehr_events`
+      
+    
+    
+
+    
+    OPTIONS()
+    as (
+      with processed_events as (
+    select * from `careflow-project-511015`.`careflow_dataset_intermediate`.`int_ehr_events_processed`
+),
+
+daily_summary as (
+    select
+        event_date,
+        department_name,
+        event_category,
+        count(distinct patient_id) as total_patients,
+        count(event_id) as total_events
+    from processed_events
+    group by 1, 2, 3
+)
+
+select * from daily_summary
+    );
+  
+[0m20:46:13.791385 [debug] [Thread-9 (]: Opening a new connection, currently in state closed
+[0m20:46:14.847070 [debug] [Thread-9 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=careflow-project-511015&j=bq:US:ec2f8b06-0eba-4966-bbcb-7f6871775a26&page=queryresults
+[0m20:46:17.795753 [debug] [Thread-9 (]: SQL status: OK in 2.948 seconds
+[0m20:46:18.947330 [debug] [Thread-9 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'c5a06745-1136-4978-95dd-1fbf2a268000', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7400c4146e10>]}
+[0m20:46:18.948272 [info ] [Thread-9 (]: 8 of 8 OK created sql table model careflow_dataset_marts.fct_ehr_events ........ [[32mCREATE TABLE (32.0 rows, 2.0 MiB processed)[0m in 5.16s]
+[0m20:46:18.949134 [debug] [Thread-9 (]: Finished running node model.careflow_transformation.fct_ehr_events
+[0m20:46:18.951248 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m20:46:18.994011 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m20:46:18.994542 [debug] [MainThread]: Connection 'model.careflow_transformation.stg_ehr_logs' was properly closed.
+[0m20:46:18.994979 [debug] [MainThread]: Connection 'model.careflow_transformation.fct_ehr_events' was properly closed.
+[0m20:46:18.995423 [debug] [MainThread]: Connection 'model.careflow_transformation.fct_conformance_cases' was properly closed.
+[0m20:46:18.995830 [debug] [MainThread]: Connection 'model.careflow_transformation.int_ehr_events_processed' was properly closed.
+[0m20:46:18.996398 [info ] [MainThread]: 
+[0m20:46:18.996939 [info ] [MainThread]: Finished running 3 table models, 5 view models in 0 hours 0 minutes and 13.93 seconds (13.93s).
+[0m20:46:18.998934 [debug] [MainThread]: Command end result
+[0m20:46:19.041329 [debug] [MainThread]: Wrote artifact WritableManifest to /workspaces/Infotact-Data-Analytics-Project/careflow_transformation/target/manifest.json
+[0m20:46:19.043676 [debug] [MainThread]: Wrote artifact SemanticManifest to /workspaces/Infotact-Data-Analytics-Project/careflow_transformation/target/semantic_manifest.json
+[0m20:46:19.045754 [debug] [MainThread]: Wrote artifact OsiDocument to /workspaces/Infotact-Data-Analytics-Project/careflow_transformation/target/osi_document.json
+[0m20:46:19.053881 [debug] [MainThread]: Wrote artifact RunExecutionResult to /workspaces/Infotact-Data-Analytics-Project/careflow_transformation/target/run_results.json
+[0m20:46:19.054379 [info ] [MainThread]: 
+[0m20:46:19.054953 [info ] [MainThread]: [31mCompleted with 1 error, 0 partial successes, and 0 warnings:[0m
+[0m20:46:19.055508 [info ] [MainThread]: 
+[0m20:46:19.056130 [error] [MainThread]: [[31mERROR[0m]: in model int_event_transitions (models/intermediate/int_event_transitions.sql)
+[0m20:46:19.056724 [error] [MainThread]:   Database Error in model int_event_transitions (models/intermediate/int_event_transitions.sql)
+  No matching signature for function TIMESTAMP_DIFF
+    Argument types: TIMESTAMP, DATETIME, DATE_TIME_PART
+    Signature: TIMESTAMP_DIFF(TIMESTAMP, TIMESTAMP, DATE_TIME_PART)
+      Argument 2: Unable to coerce type DATETIME to expected type TIMESTAMP
+    Signature: TIMESTAMP_DIFF(DATETIME, DATETIME, DATE_TIME_PART)
+      Argument 1: Unable to coerce type TIMESTAMP to expected type DATETIME at [24:5]
+  compiled code at target/run/careflow_transformation/models/intermediate/int_event_transitions.sql
+[0m20:46:19.057240 [info ] [MainThread]: 
+[0m20:46:19.057805 [info ] [MainThread]:   compiled code at target/compiled/careflow_transformation/models/intermediate/int_event_transitions.sql
+[0m20:46:19.058309 [info ] [MainThread]: 
+[0m20:46:19.058943 [info ] [MainThread]: Done. PASS=6 WARN=0 ERROR=1 SKIP=1 NO-OP=0 REUSED=0 TOTAL=8
+[0m20:46:19.059964 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 16.68192, "process_in_blocks": "0", "process_kernel_time": 0.649863, "process_mem_max_rss": "288268", "process_out_blocks": "4480", "process_user_time": 6.524389}
+[0m20:46:19.061166 [debug] [MainThread]: Command `dbt run` failed at 20:46:19.060965 after 16.68 seconds
+[0m20:46:19.061893 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7400c4146390>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7400dfc60e30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7400c7aeef30>]}
+[0m20:46:19.062597 [debug] [MainThread]: Flushing usage events
+[0m20:46:20.146786 [debug] [MainThread]: An error was encountered while trying to flush usage events
