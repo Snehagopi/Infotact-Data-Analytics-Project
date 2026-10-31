@@ -8,12 +8,12 @@
 
 renamed as (
     select
-        cast(event_id as varchar) as event_id,
-        cast(patient_id as varchar) as patient_id,
+        cast(event_id as string) as event_id,
+        cast(patient_id as string) as patient_id,
         cast(timestamp as timestamp) as event_timestamp,
         lower(event_type) as event_type,
-        cast(department as varchar) as department_name,
-        cast(details as varchar) as event_details
+        cast(department as string) as department_name,
+        cast(details as string) as event_details
     from source
 )
 
