@@ -1,11 +1,7 @@
 {{
     config(
         materialized='table',
-        partition_by={
-            "field": "transition_path",
-            "data_type": "string"
-        },
-        cluster_by=["previous_activity", "current_activity"]
+        cluster_by=["transition_path", "previous_activity", "current_activity"]
     )
 }}
 
