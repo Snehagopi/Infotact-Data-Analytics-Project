@@ -127,3 +127,63 @@ Compilation Error
 [0m20:21:17.560190 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7180545e6c60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7180545e5f40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x71806c4af5b0>]}
 [0m20:21:17.561450 [debug] [MainThread]: Flushing usage events
 [0m20:21:18.391779 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m20:23:42.054423 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x79a2ed9e6120>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x79a2ef924e10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x79a2ec1df890>]}
+
+
+============================== 20:23:42.057882 | 6be10e1e-7c50-43cc-b841-2489b53296d3 ==============================
+[0m20:23:42.057882 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m20:23:42.058671 [debug] [MainThread]: running dbt with arguments {'send_anonymous_usage_stats': 'True', 'use_colors': 'True', 'partial_parse': 'True', 'introspect': 'True', 'hints_enabled': 'True', 'cache_selected_only': 'False', 'use_experimental_parser': 'False', 'static_parser': 'True', 'no_print': 'None', 'warn_error': 'None', 'invocation_command': 'dbt run --profiles-dir .', 'printer_width': '80', 'log_cache_events': 'False', 'write_json': 'True', 'maximum_seed_size_mib': '1', 'fail_fast': 'False', 'version_check': 'True', 'debug': 'False', 'log_format': 'default', 'quiet': 'False', 'empty': 'False', 'target_path': 'None', 'indirect_selection': 'eager', 'profiles_dir': '.', 'log_path': '/workspaces/Infotact-Data-Analytics-Project/careflow_transformation/logs', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])'}
+[0m20:23:42.059175 [debug] [MainThread]: Tracking: tracking
+[0m20:23:42.994413 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '6be10e1e-7c50-43cc-b841-2489b53296d3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x79a2d5a76060>]}
+[0m20:23:43.077910 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '6be10e1e-7c50-43cc-b841-2489b53296d3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x79a2ecfab240>]}
+[0m20:23:43.078882 [info ] [MainThread]: Registered adapter: bigquery=1.12.1
+[0m20:23:43.261969 [debug] [MainThread]: checksum: 2326cbd69d492369623de14dc3c4eb7e55972d9ff8b14f342ac2bb180c17fb78, vars: {}, profile: careflow_transformation, target: dev, version: 1.13.0b1
+[0m20:23:43.262847 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m20:23:43.263457 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '6be10e1e-7c50-43cc-b841-2489b53296d3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x79a2d578c450>]}
+[0m20:23:45.381454 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '6be10e1e-7c50-43cc-b841-2489b53296d3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x79a2d49566c0>]}
+[0m20:23:45.647247 [debug] [MainThread]: Wrote artifact WritableManifest to /workspaces/Infotact-Data-Analytics-Project/careflow_transformation/target/manifest.json
+[0m20:23:45.666344 [debug] [MainThread]: Wrote artifact SemanticManifest to /workspaces/Infotact-Data-Analytics-Project/careflow_transformation/target/semantic_manifest.json
+[0m20:23:45.712199 [debug] [MainThread]: Wrote artifact OsiDocument to /workspaces/Infotact-Data-Analytics-Project/careflow_transformation/target/osi_document.json
+[0m20:23:45.723213 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '6be10e1e-7c50-43cc-b841-2489b53296d3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x79a2d4451550>]}
+[0m20:23:45.723786 [info ] [MainThread]: Found 8 models, 12 data tests, 1 source, 561 macros
+[0m20:23:45.724363 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '6be10e1e-7c50-43cc-b841-2489b53296d3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x79a2d42b7110>]}
+[0m20:23:45.726936 [info ] [MainThread]: 
+[0m20:23:45.727495 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m20:23:45.727960 [info ] [MainThread]: 
+[0m20:23:45.728701 [debug] [MainThread]: Acquiring new bigquery connection 'master'
+[0m20:23:45.734465 [debug] [ThreadPool]: Acquiring new bigquery connection 'list_careflow-project-511015'
+[0m20:23:45.735198 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m20:23:45.736438 [debug] [ThreadPool]: Acquiring new bigquery connection 'list_careflow-project-511015'
+[0m20:23:45.737261 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m20:23:45.738122 [debug] [ThreadPool]: Acquiring new bigquery connection 'list_careflow-project-511015'
+[0m20:23:45.738716 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m20:23:45.747403 [debug] [ThreadPool]: BigQuery adapter: Got an error when attempting to create a bigquery " "client: 'Runtime Error
+  Failed to authenticate with supplied credentials
+  error:
+  Your default credentials were not found. To set up Application Default Credentials, see https://cloud.google.com/docs/authentication/external/set-up-adc for more information.'
+[0m20:23:45.749151 [debug] [ThreadPool]: BigQuery adapter: Got an error when attempting to create a bigquery " "client: 'Runtime Error
+  Failed to authenticate with supplied credentials
+  error:
+  Your default credentials were not found. To set up Application Default Credentials, see https://cloud.google.com/docs/authentication/external/set-up-adc for more information.'
+[0m20:23:45.748182 [debug] [ThreadPool]: BigQuery adapter: Got an error when attempting to create a bigquery " "client: 'Runtime Error
+  Failed to authenticate with supplied credentials
+  error:
+  Your default credentials were not found. To set up Application Default Credentials, see https://cloud.google.com/docs/authentication/external/set-up-adc for more information.'
+[0m20:23:45.750179 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m20:23:45.752700 [debug] [MainThread]: BigQuery adapter: Got an error when attempting to create a bigquery " "client: 'Runtime Error
+  Failed to authenticate with supplied credentials
+  error:
+  Your default credentials were not found. To set up Application Default Credentials, see https://cloud.google.com/docs/authentication/external/set-up-adc for more information.'
+[0m20:23:45.753275 [info ] [MainThread]: 
+[0m20:23:45.753802 [info ] [MainThread]: Finished running  in 0 hours 0 minutes and 0.02 seconds (0.02s).
+[0m20:23:45.754537 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Database Error
+  Runtime Error
+    Failed to authenticate with supplied credentials
+    error:
+    Your default credentials were not found. To set up Application Default Credentials, see https://cloud.google.com/docs/authentication/external/set-up-adc for more information.
+[0m20:23:45.755286 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 3.8128448, "process_in_blocks": "11016", "process_kernel_time": 0.502528, "process_mem_max_rss": "271284", "process_out_blocks": "2864", "process_user_time": 5.154388}
+[0m20:23:45.755985 [debug] [MainThread]: Command `dbt run` failed at 20:23:45.755872 after 3.81 seconds
+[0m20:23:45.756504 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x79a2d4310590>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x79a2d42d2150>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x79a2d42eba10>]}
+[0m20:23:45.756969 [debug] [MainThread]: Flushing usage events
+[0m20:23:46.586605 [debug] [MainThread]: An error was encountered while trying to flush usage events
