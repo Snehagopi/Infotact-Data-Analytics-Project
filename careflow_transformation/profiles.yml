@@ -1,0 +1,11 @@
+careflow_transformation:
+  target: dev
+  outputs:
+    dev:
+      type: bigquery
+      method: oauth  # Or 'service-account' if using a JSON key file
+      project: careflow-project-511015
+      dataset: careflow_dataset
+      location: US
+      threads: 4
+      timeout_seconds: 300
