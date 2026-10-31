@@ -4,19 +4,14 @@ with staging as (
 
 enriched as (
     select
-        event_id,
-        patient_id,
+        case_id as event_id,
+        case_id as patient_id,
         event_timestamp,
-        date_trunc('day', event_timestamp) as event_date,
+        date_trunc(event_timestamp, day) as event_date,
         event_type,
         department_name,
         event_details,
-        case 
-            when lower(event_type) like '%admission%' or lower(event_type) like '%encounter%' then 'clinical_encounter'
-            when lower(event_type) like '%lab%' or lower(event_type) like '%test%' then 'diagnostic'
-            when lower(event_type) like '%medication%' or lower(event_type) like '%prescription%' then 'pharmacy'
-            else 'general_operation'
-        end as event_category
+        'encounter' as event_category
     from staging
 )
 
