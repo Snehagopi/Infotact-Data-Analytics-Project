@@ -14,8 +14,8 @@ SELECT
     previous_activity,
     current_activity,
     CONCAT(COALESCE(previous_activity, 'START'), ' -> ', current_activity) AS transition_path,
-    previous_timestamp,
-    current_timestamp,
-    TIMESTAMP_DIFF(current_timestamp, previous_timestamp, MINUTE) AS transition_duration_minutes
+    CAST(previous_timestamp AS TIMESTAMP) AS previous_timestamp,
+    CAST(current_timestamp AS TIMESTAMP) AS current_timestamp,
+    TIMESTAMP_DIFF(CAST(current_timestamp AS TIMESTAMP), CAST(previous_timestamp AS TIMESTAMP), MINUTE) AS transition_duration_minutes
 FROM ordered_events
 WHERE previous_activity IS NOT NULL
