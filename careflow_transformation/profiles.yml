@@ -3,9 +3,9 @@ careflow_transformation:
   outputs:
     dev:
       type: bigquery
-      method: oauth  # Or 'service-account' if using a JSON key file
+      method: service-account
       project: careflow-project-511015
       dataset: careflow_dataset
       location: US
       threads: 4
-      timeout_seconds: 300
+      keyfile: my-service-account.json.json
