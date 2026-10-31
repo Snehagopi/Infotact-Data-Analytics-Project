@@ -106,3 +106,24 @@ https://docs.getdbt.com/docs/configure-your-profile
 [0m20:43:56.058556 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x77b670c110f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x77b670b917f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x77b670b70490>]}
 [0m20:43:56.059109 [debug] [MainThread]: Flushing usage events
 [0m20:43:56.999220 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m20:21:12.046441 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x71806dbe6120>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x71806fb40cd0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x71806c3df890>]}
+
+
+============================== 20:21:12.061753 | 3cfa30dd-90e9-4d69-a9d9-91423e161515 ==============================
+[0m20:21:12.061753 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m20:21:12.062530 [debug] [MainThread]: running dbt with arguments {'introspect': 'True', 'target_path': 'None', 'invocation_command': 'dbt run --profiles-dir .', 'cache_selected_only': 'False', 'quiet': 'False', 'partial_parse': 'True', 'log_format': 'default', 'maximum_seed_size_mib': '1', 'debug': 'False', 'use_experimental_parser': 'False', 'use_colors': 'True', 'empty': 'False', 'version_check': 'True', 'send_anonymous_usage_stats': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'static_parser': 'True', 'no_print': 'None', 'log_cache_events': 'False', 'warn_error': 'None', 'profiles_dir': '.', 'log_path': '/workspaces/Infotact-Data-Analytics-Project/careflow_transformation/logs', 'fail_fast': 'False', 'hints_enabled': 'True'}
+[0m20:21:12.063063 [debug] [MainThread]: Tracking: tracking
+[0m20:21:15.338060 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '3cfa30dd-90e9-4d69-a9d9-91423e161515', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x718055a183e0>]}
+[0m20:21:15.424808 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '3cfa30dd-90e9-4d69-a9d9-91423e161515', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x718055a5fbd0>]}
+[0m20:21:15.425835 [info ] [MainThread]: Registered adapter: bigquery=1.12.1
+[0m20:21:15.629973 [debug] [MainThread]: checksum: 2326cbd69d492369623de14dc3c4eb7e55972d9ff8b14f342ac2bb180c17fb78, vars: {}, profile: careflow_transformation, target: dev, version: 1.13.0b1
+[0m20:21:15.630883 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m20:21:15.631490 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '3cfa30dd-90e9-4d69-a9d9-91423e161515', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x718055b5e550>]}
+[0m20:21:17.556496 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Compilation Error
+  Model 'model.careflow_transformation.stg_ehr_events' (models/staging/stg_ehr_events.sql) depends on a source named 'raw_data.raw_ehr_events' which was not found
+[0m20:21:17.557783 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 5.6294436, "process_in_blocks": "246744", "process_kernel_time": 0.712979, "process_mem_max_rss": "270908", "process_out_blocks": "12248", "process_user_time": 5.537449}
+[0m20:21:17.559386 [debug] [MainThread]: Command `dbt run` failed at 20:21:17.559225 after 5.63 seconds
+[0m20:21:17.560190 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7180545e6c60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7180545e5f40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x71806c4af5b0>]}
+[0m20:21:17.561450 [debug] [MainThread]: Flushing usage events
+[0m20:21:18.391779 [debug] [MainThread]: An error was encountered while trying to flush usage events
