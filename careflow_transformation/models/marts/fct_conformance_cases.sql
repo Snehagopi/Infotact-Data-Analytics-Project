@@ -1,3 +1,15 @@
+{{
+    config(
+        materialized='table',
+        partition_by={
+            "field": "case_start_time",
+            "data_type": "timestamp",
+            "granularity": "day"
+        },
+        cluster_by=["conformance_status"]
+    )
+}}
+
 WITH ordered_path AS (
     SELECT
         case_id,
