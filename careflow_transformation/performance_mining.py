@@ -1,6 +1,7 @@
 from pathlib import Path
 import pandas as pd
 import pm4py
+import json
 
 BASE_DIR = Path(__file__).resolve().parent
 from bigquery_loader import load_ehr_logs
@@ -108,3 +109,25 @@ print(activity_metrics.to_string(index=False))
 
 activity_metrics.to_csv(BASE_DIR / "performance_activity_metrics.csv", index=False)
 print("Saved performance_activity_metrics.csv")
+
+# Process graph for Power BI custom visuals (nodes + edges)
+activity_counts = event_log["concept:name"].value_counts()
+nodes = pd.DataFrame({
+    "activity": activity_counts.index,
+    "event_count": activity_counts.values,
+})
+nodes["is_start"] = nodes["activity"].isin(start_activities.keys())
+nodes["is_end"] = nodes["activity"].isin(end_activities.keys())
+nodes.to_csv(BASE_DIR / "process_graph_nodes.csv", index=False)
+
+edges = transition_metrics.rename(
+    columns={"source_activity": "source", "target_activity": "target"}
+)
+
+graph = {
+    "nodes": nodes.to_dict(orient="records"),
+    "edges": edges.to_dict(orient="records"),
+}
+with open(BASE_DIR / "process_graph.json", "w") as f:
+    json.dump(graph, f, indent=2)
+print("Saved process_graph_nodes.csv and process_graph.json")
