@@ -4,7 +4,7 @@ import pm4py
 import json
 
 BASE_DIR = Path(__file__).resolve().parent
-from bigquery_loader import load_ehr_logs
+from bigquery_loader import load_ehr_logs, upload_dataframe
 
 df = load_ehr_logs()
 
@@ -131,3 +131,9 @@ graph = {
 with open(BASE_DIR / "process_graph.json", "w") as f:
     json.dump(graph, f, indent=2)
 print("Saved process_graph_nodes.csv and process_graph.json")
+
+# Export mining outputs to BigQuery for Power BI
+upload_dataframe(transition_metrics, "pm_transition_metrics")
+upload_dataframe(variant_metrics, "pm_variant_metrics")
+upload_dataframe(activity_metrics, "pm_activity_metrics")
+upload_dataframe(nodes, "pm_process_graph_nodes")
