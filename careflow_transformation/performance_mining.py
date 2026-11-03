@@ -80,3 +80,31 @@ print(variant_metrics.to_string(index=False))
 
 variant_metrics.to_csv(BASE_DIR / "performance_variant_metrics.csv", index=False)
 print("Saved performance_variant_metrics.csv")
+
+# Activity time: time from each activity until the next one in the same case
+# (data has one timestamp per event, so this is service + waiting time combined)
+activity_times = event_log[["case:concept:name", "concept:name", "time:timestamp"]].copy()
+activity_times["next_timestamp"] = (
+    activity_times.groupby("case:concept:name")["time:timestamp"].shift(-1)
+)
+activity_times["activity_minutes"] = (
+    activity_times["next_timestamp"] - activity_times["time:timestamp"]
+).dt.total_seconds() / 60
+
+activity_metrics = (
+    activity_times.dropna(subset=["activity_minutes"])
+    .groupby("concept:name")["activity_minutes"]
+    .agg(
+        event_count="size",
+        mean_minutes="mean",
+        median_minutes="median",
+        max_minutes="max",
+    )
+    .reset_index()
+    .rename(columns={"concept:name": "activity"})
+    .sort_values("mean_minutes", ascending=False)
+)
+print(activity_metrics.to_string(index=False))
+
+activity_metrics.to_csv(BASE_DIR / "performance_activity_metrics.csv", index=False)
+print("Saved performance_activity_metrics.csv")
