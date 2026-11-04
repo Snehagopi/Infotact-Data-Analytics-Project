@@ -3,7 +3,8 @@ import pandas as pd
 import pm4py
 
 BASE_DIR = Path(__file__).resolve().parent
-from bigquery_loader import load_ehr_logs
+from bigquery_loader import load_ehr_logs, upload_dataframe
+
 
 df = load_ehr_logs()
 
@@ -96,3 +97,8 @@ print(conformance_scores.to_string(index=False))
 
 conformance_scores.to_csv(BASE_DIR / "conformance_scores.csv", index=False)
 print("Saved conformance_scores.csv")
+
+
+# Export conformance outputs to BigQuery for Power BI
+upload_dataframe(conformance_cases, "pm_conformance_cases")
+upload_dataframe(conformance_scores, "pm_conformance_scores")
