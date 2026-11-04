@@ -68,3 +68,31 @@ print(conformance_cases["is_conformant"].value_counts())
 
 conformance_cases.to_csv(BASE_DIR / "conformance_case_results.csv", index=False)
 print("Saved conformance_case_results.csv")
+
+# Fitness and precision scores (alignments + token-based replay)
+alignment_fitness = pm4py.fitness_alignments(event_log, net, initial_marking, final_marking)
+alignment_precision = pm4py.precision_alignments(event_log, net, initial_marking, final_marking)
+
+tbr_fitness = pm4py.fitness_token_based_replay(event_log, net, initial_marking, final_marking)
+tbr_precision = pm4py.precision_token_based_replay(event_log, net, initial_marking, final_marking)
+
+conformance_scores = pd.DataFrame([
+    {
+        "method": "alignments",
+        "percent_conformant_cases": alignment_fitness["percentage_of_fitting_traces"],
+        "average_case_fitness": alignment_fitness["average_trace_fitness"],
+        "log_fitness": alignment_fitness["log_fitness"],
+        "precision": alignment_precision,
+    },
+    {
+        "method": "token_based_replay",
+        "percent_conformant_cases": tbr_fitness["percentage_of_fitting_traces"],
+        "average_case_fitness": tbr_fitness["average_trace_fitness"],
+        "log_fitness": tbr_fitness["log_fitness"],
+        "precision": tbr_precision,
+    },
+])
+print(conformance_scores.to_string(index=False))
+
+conformance_scores.to_csv(BASE_DIR / "conformance_scores.csv", index=False)
+print("Saved conformance_scores.csv")

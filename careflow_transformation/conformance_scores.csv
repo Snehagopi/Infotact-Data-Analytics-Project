@@ -1,0 +1,3 @@
+method,percent_conformant_cases,average_case_fitness,log_fitness,precision
+alignments,59.49,0.9324833333333181,0.9250522654529981,1.0
+token_based_replay,59.49,0.9493625,0.9405156970426712,1.0
