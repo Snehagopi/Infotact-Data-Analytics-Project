@@ -20,10 +20,18 @@ Discharge), where they wait the most, and why some patients take longer.
 - `process_mining.py` - process map, variants, inductive miner and heuristics miner
 - `waiting_time_analysis.py` - waiting time between each pair of activities
 - `careflow_process_mining.ipynb` - Colab notebook with the whole analysis and findings
+- `performance_mining.py` - PM4Py performance DFG, activity times, variant metrics, process graph export
+- `conformance_checking.py` - reference model, alignment conformance checking, fitness and precision
+
 
 Output files:
 - `process_map.png`, `inductive_process_model.png`, `heuristics_process_model.png`, `performance_dfg.png`
 - `transition_waiting_times.csv`, `variant_case_durations.csv`
+- `performance_transition_metrics.csv`, `performance_activity_metrics.csv`, `performance_variant_metrics.csv`
+- `process_graph.json`, `process_graph_nodes.csv` - process graph for Power BI custom visuals
+- `reference_model.pnml`, `reference_model.png` - reference (ideal) pathway as a Petri net
+- `conformance_case_results.csv`, `conformance_scores.csv` - conformance result per case and overall scores
+
 
 ## How to run
 
