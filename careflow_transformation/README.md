@@ -46,7 +46,12 @@ Then:
 dbt run --select stg_ehr_logs
 python process_mining.py
 python waiting_time_analysis.py
+python performance_mining.py
+python conformance_checking.py
+
 ```
+Note: `conformance_checking.py` rewrites `reference_model.pnml` with new IDs on every run.
+The model stays the same, so run `git restore reference_model.pnml` before committing.
 
 ## What I found
 
