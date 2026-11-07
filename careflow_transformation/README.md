@@ -70,3 +70,15 @@ The model stays the same, so run `git restore reference_model.pnml` before commi
   as soon as the doctor asks for it.
 - Check why so many patients go back to Triage after X-Ray. If the X-Ray report went
   straight to the doctor, the extra Triage visit could be avoided.
+
+
+## BigQuery output tables
+
+All tables are in `careflow_dataset` and are ready for Power BI:
+
+- `pm_transition_metrics` - count and mean/median/min/max time for each transition
+- `pm_variant_metrics` - case count, share and duration for each variant
+- `pm_activity_metrics` - time from each activity to the next one
+- `pm_process_graph_nodes` - activities with frequency and start/end flags
+- `pm_conformance_cases` - fitness, deviations and conformance flag for each case
+- `pm_conformance_scores` - fitness and precision (alignments and token replay)
