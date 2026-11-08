@@ -82,3 +82,13 @@ All tables are in `careflow_dataset` and are ready for Power BI:
 - `pm_process_graph_nodes` - activities with frequency and start/end flags
 - `pm_conformance_cases` - fitness, deviations and conformance flag for each case
 - `pm_conformance_scores` - fitness and precision (alignments and token replay)
+
+
+## Conformance checking results
+
+Reference pathway: Registration -> Triage -> Doctor -> X-Ray -> Discharge
+
+- 59.49% of patient journeys follow the reference pathway exactly.
+- 40.51% (4,051 cases) have a loop-back: Triage and Doctor again after X-Ray.
+- Log fitness: 0.925 with alignments and 0.941 with token-based replay.
+- Precision: 1.0 for both methods, so the model allows no extra behaviour.
