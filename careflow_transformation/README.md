@@ -64,6 +64,21 @@ The model stays the same, so run `git restore reference_model.pnml` before commi
 - Around 40% of patients go back to Triage after the X-Ray. These patients stay about
   115 minutes in total compared to 77 minutes for the normal path, so almost 38 minutes extra.
 
+## Performance mining results
+
+Average time between activities (from `performance_transition_metrics.csv`):
+
+- Registration -> Triage: 10.0 min
+- Triage -> Doctor: 19.3 min
+- Doctor -> X-Ray: 27.5 min (slowest step, every patient goes through it)
+- X-Ray -> Discharge: 20.0 min
+- X-Ray -> Triage: 20.0 min (rework loop)
+- Doctor -> Discharge: 20.0 min
+
+Triage and Doctor handle 14,051 events each, compared with 10,000 for the other
+activities, because of the rework loop after X-Ray.
+
+
 ## Suggestions
 
 - Reduce the wait for X-Ray after the doctor visit, for example by booking the X-Ray
