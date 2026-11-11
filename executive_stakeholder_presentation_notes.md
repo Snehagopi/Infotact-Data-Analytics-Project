@@ -1,6 +1,6 @@
 ﻿# CareFlow Executive Stakeholder Presentation Notes
 **Audience:** Chief Medical Officer (CMO), Chief Operating Officer (COO), Clinical Directors  
-**Presenter:** Sneha (BI & Quality Lead / BI Dashboard Developer)
+**Presenter:** Sneha Gopi (snehagopi18@gmail.com)
 
 ## Executive Summary Script
 - **Slide 1 â€” Overview:** Over the past 4 weeks, we ingested 58,102 clinical events across 10,034 patient encounters, achieving an overall process conformance rate of 99.0%, well above our 85.0% institutional target.

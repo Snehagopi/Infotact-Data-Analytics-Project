@@ -1,5 +1,5 @@
 ﻿# Clinical Quality KPI Scorecard & Final SLA Benchmark
-**Author:** Sneha (Member 4 - BI & Quality Lead)  
+**Author:** Sneha Gopi (snehagopi18@gmail.com)  
 **Final Project Milestone Review:** CareFlow Weeks 1â€“4
 
 ## Final Metric Scorecard

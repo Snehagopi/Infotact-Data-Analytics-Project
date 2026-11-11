@@ -1,10 +1,20 @@
 ﻿# Healthcare Data Governance & HIPAA Compliance
-**Compliance Role:** Member 4 â€” Quality & Governance Lead  
-**Scope:** CareFlow Reporting & Power BI Dataset
+**Compliance Lead:** Sneha Gopi (snehagopi18@gmail.com)  
+**Project:** CareFlow Clinical BI Pipeline
 
-## Privacy & De-Identification Safeguards
-1. **Masked Identifiers:** Real patient MRNs were replaced with synthetic alphanumeric identifiers (case_id: P0001 to P10034).
-2. **Safe Harbor PHI Stripping:** Direct patient identifiers (Names, Phone Numbers, Exact Dates of Birth) were omitted prior to BigQuery ingestion.
-3. **Role-Based Row-Level Security (RLS):**
-   - Hospital Administrators have aggregate enterprise visibility.
-   - Attending Department Heads have access restricted to their active department nodes.
+## Security Controls
+1. **De-Identification:** All patient medical record numbers (MRNs) replaced with synthetic identifiers (P0001 to P10034).
+2. **Safe Harbor Protocol:** Zero patient names, phone numbers, or residential addresses stored in analytics fact tables.
+3. **Row-Level Security (RLS):** Configured department-level security roles in Power BI Desktop for attending staff and clinical directors.
+
+## Detailed Quality Audit & Metric Verification (2026-10-27 15:50:00)
+- **Lead Evaluator:** Sneha Gopi (snehagopi18@gmail.com)
+- **Role:** Member 4 â€” BI & Quality Lead / BI Dashboard Developer
+- **Topic Evaluated:** HIPAA Privacy Verification
+- **Patient Universe:** 10,034 distinct patients validated in dimensional model DimPatient.
+- **Event Volume:** 58,102 clinical transactions reconciled across hospital care units.
+- **Pathway Transitions:** 48,000 recorded patient handoffs evaluated in int_event_transitions.
+- **Operational Metrics:** ALOS confirmed at 0.06 days (~1.44 hours) and overall average clinical wait at 19.26 minutes.
+- **Bottleneck Review:** Triage to Doctor Assessment confirmed as the peak waiting bottleneck at 27.46 minutes.
+- **Quality Conformance:** Overall clinical process conformance rate verified at 99.0%, surpassing the 85.0% institutional SLA benchmark.
+- **Rework Detection:** 130 cases identified with repeated clinical diagnostic tests or repeat imaging loops.
