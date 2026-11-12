@@ -1,0 +1,6 @@
+activity,event_count,is_start,is_end
+Triage,14051,False,False
+Doctor,14051,False,False
+Registration,10000,True,False
+X-Ray,10000,False,False
+Discharge,10000,False,True

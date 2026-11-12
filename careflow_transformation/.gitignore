@@ -1,0 +1,15 @@
+
+target/
+dbt_packages/
+logs/
+.env
+
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Local data and generated files
+data/
+*.xes
+*.gv
