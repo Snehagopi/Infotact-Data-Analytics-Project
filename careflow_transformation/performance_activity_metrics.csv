@@ -1,0 +1,5 @@
+activity,event_count,mean_minutes,median_minutes,max_minutes
+Doctor,14051,25.304106469290442,25.0,40.0
+X-Ray,10000,19.9938,20.0,30.0
+Triage,14051,19.310369368728203,19.0,30.0
+Registration,10000,9.9688,10.0,15.0

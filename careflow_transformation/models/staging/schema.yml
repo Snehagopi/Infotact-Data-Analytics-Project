@@ -1,0 +1,16 @@
+models:
+  - name: stg_ehr_logs
+    description: "Cleaned EHR events with case id, activity and timestamp"
+    columns:
+      - name: Case_ID
+        description: "Patient case id"
+        data_tests:
+          - not_null
+      - name: Activity_Name
+        description: "Activity done in the hospital"
+        data_tests:
+          - not_null
+      - name: Timestamp
+        description: "Time of the activity"
+        data_tests:
+          - not_null
