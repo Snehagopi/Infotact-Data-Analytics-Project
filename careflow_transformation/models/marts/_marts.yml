@@ -1,0 +1,18 @@
+version: 2
+
+models:
+  - name: fct_ehr_events
+    description: "Final fact table providing daily aggregated EHR event metrics by department and category."
+    columns:
+      - name: event_date
+        description: "Date of the aggregated events."
+        tests:
+          - not_null
+      - name: department_name
+        description: "Department where events occurred."
+      - name: event_category
+        description: "Business category of the event."
+      - name: total_patients
+        description: "Distinct count of patients served."
+      - name: total_events
+        description: "Total volume of events logged."

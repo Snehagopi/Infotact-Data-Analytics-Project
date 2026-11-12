@@ -1,0 +1,11 @@
+careflow_transformation:
+  target: dev
+  outputs:
+    dev:
+      type: bigquery
+      method: service-account
+      project: careflow-project-511015
+      dataset: careflow_dataset
+      location: US
+      threads: 4
+      keyfile: my-service-account.json.json

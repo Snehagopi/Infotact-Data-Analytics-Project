@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: careflow
+    database: careflow-project-511015
+    schema: careflow_dataset
+    tables:
+      - name: raw_ehr_events

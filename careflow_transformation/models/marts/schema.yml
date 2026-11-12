@@ -1,0 +1,14 @@
+version: 2
+models:
+  - name: fct_process_bottlenecks
+    description: "Mart table containing aggregated process transition metrics and bottleneck indicators."
+    columns:
+      - name: transition_path
+        description: "The source-to-target activity sequence (e.g., Triage -> Doctor)."
+        tests:
+          - unique
+          - not_null
+      - name: avg_duration_minutes
+        description: "Average waiting/transition time in minutes."
+      - name: p90_duration_minutes
+        description: "90th percentile transition duration for bottleneck analysis."
