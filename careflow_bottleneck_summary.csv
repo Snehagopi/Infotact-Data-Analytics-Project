@@ -1,0 +1,7 @@
+Activity_Name,Next_Activity,Average,Median,Maximum,Minimum,Count
+Doctor,X-Ray,27.4622,28,40,15,10000
+X-Ray,Discharge,19.9961338040007,20,30,10,5949
+X-Ray,Triage,19.9903727474698,20,30,10,4051
+Doctor,Discharge,19.9767958528758,20,30,10,4051
+Triage,Doctor,19.3103693687282,19,30,10,14051
+Registration,Triage,9.9688,10,15,5,10000
