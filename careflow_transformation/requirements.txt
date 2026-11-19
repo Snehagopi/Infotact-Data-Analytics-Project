@@ -1,6 +1,0 @@
-dbt-bigquery
-pm4py
-pandas
-google-cloud-bigquery
-db-dtypes
-pyarrow

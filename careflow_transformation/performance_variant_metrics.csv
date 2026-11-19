@@ -1,3 +1,0 @@
-variant,case_count,mean_minutes,median_minutes,max_minutes,case_percent
-Registration -> Triage -> Doctor -> X-Ray -> Discharge,5949,77.44562111279207,77.0,113.0,59.489999999999995
-Registration -> Triage -> Doctor -> X-Ray -> Triage -> Doctor -> Discharge,4051,114.97901752653665,115.0,160.0,40.510000000000005

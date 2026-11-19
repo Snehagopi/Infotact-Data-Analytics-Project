@@ -1,7 +1,0 @@
-Activity_Name,Next_Activity,transition_count,average_wait_minutes,median_wait_minutes
-Doctor,X-Ray,10000,27.4622,28.0
-X-Ray,Discharge,5949,19.99613380400067,20.0
-X-Ray,Triage,4051,19.99037274746976,20.0
-Doctor,Discharge,4051,19.97679585287583,20.0
-Triage,Doctor,14051,19.310369368728203,19.0
-Registration,Triage,10000,9.9688,10.0
